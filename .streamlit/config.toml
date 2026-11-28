@@ -1,0 +1,11 @@
+[server]
+port = 8519
+headless = true
+address = "127.0.0.1"
+
+[theme]
+base = "dark"
+primaryColor = "#38BDF8"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111827"
+textColor = "#F8FAFC"
